@@ -9,14 +9,14 @@
 [![Platform](https://img.shields.io/badge/platform-Windows-444?style=flat-square)]()
 [![Legends Mod](https://img.shields.io/badge/Legends%20Mod-uyumlu-2f6f4e?style=flat-square)]()
 
-[**⬇ Kurulum dosyasını indir**](../../releases/latest) · [🌐 Tanıtım sayfası](https://pandomentall.github.io/BattleBrothersTurkceYama-Kurulum/) · [Ekran görüntüleri](#ekran-görüntüleri) · [SSS](#sık-sorulan-sorular)
+[**⬇ Kurulum dosyasını indir**](../../releases/latest) · [🌐 Tanıtım sayfası](https://pandomentall.github.io/BattleBrothersTurkceYama-Kurulum/) · [Oyundan görüntüler](#oyundan-görüntüler) · [SSS](#sık-sorulan-sorular)
 
 </div>
 
 <br>
 
 <p align="center">
-  <img src="docs/ekran-goruntuleri/1-hosgeldiniz.png" width="640" alt="Kurulum sihirbazı — hoş geldiniz ekranı">
+  <img src="docs/ekran-goruntuleri/oyun-1-ana-menu.jpg" width="720" alt="Battle Brothers ana menüsü Türkçe: Yeni Sefer, Sefer Yükle, Senaryolar, Seçenekler">
 </p>
 
 ## Kurulum
@@ -39,7 +39,21 @@ Oyun klasöründeki `BB_TurkceYama\BB_TurkceYama_Kaldir.exe` dosyasını çalı�
 ya da Windows **Ayarlar → Uygulamalar** listesinden **Battle Brothers Türkçe
 Yama**'yı kaldırın. Yamanın değiştirdiği her dosya özgün hâline döner.
 
-## Ekran görüntüleri
+## Oyundan görüntüler
+
+<p align="center">
+  <img src="docs/ekran-goruntuleri/oyun-2-baslangic.jpg" width="720" alt="Battle Brothers açılış anlatısı Türkçe: bölüğün kuruluş metni">
+</p>
+<p align="center">
+  <img src="docs/ekran-goruntuleri/oyun-3-sozlesme.png" width="430" alt="Battle Brothers sözleşme pazarlığı Türkçe diyalog metni">
+  <img src="docs/ekran-goruntuleri/oyun-4-yerlesim.png" width="330" alt="Battle Brothers yerleşim bilgi balonu Türkçe: Rothenmark şehir açıklaması">
+</p>
+
+> Olay ve sözleşme metinlerinin bir kısmı hâlâ İngilizce — yama yaklaşık %80
+> seviyesinde ve çeviri sürüyor. Yukarıdaki karelerde görülen `Negotiations`
+> ve `Relations` gibi başlıklar bu nedenle özgün hâlinde.
+
+## Kurulum sihirbazı
 
 <p align="center">
   <img src="docs/ekran-goruntuleri/4-konum.png" width="410" alt="Kurulum konumu seçimi">
